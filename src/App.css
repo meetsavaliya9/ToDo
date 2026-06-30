@@ -1,0 +1,55 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.Heading{
+  font-weight: 750;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.outer-div{
+  display: flex;
+  justify-content: center;
+}
+.main-div{
+  height: 1000PX;
+  width: 800PX;
+}
+.row{
+  width: 100%;
+}
+.btn{
+  width: 80px;
+  height: 40px;
+}
+.delete{
+  margin-top: 20px;
+}
+input{
+  height: 40px;
+  border-radius: 5px;
+}
+.todoname{
+  text-align: left;
+  margin-left: 140px;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+.tododate{
+  margin-right: 40px;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+.EnterTodo{
+  width: 300px;
+  margin-left: 110px;
+}
+.outer-div{
+  width: 750px;
+  min-height: 500px;
+}
